@@ -1,0 +1,33 @@
+{
+ "n": 3970,
+ "name": "Cash Flow Planner",
+ "function": "financial planner for freelance cash flow with adjustable goals, deadlines and priorities",
+ "palette": "#c4b5fd",
+ "layout": "split",
+ "port": 39700,
+ "defaults": [
+  36000.0,
+  6000.0,
+  3000.0,
+  12.0
+ ],
+ "result": [
+  30000.0,
+  2500.0,
+  42000.0,
+  16.67
+ ],
+ "inputs": [
+  "Goal amount",
+  "Already set aside",
+  "Monthly contribution",
+  "Months until the deadline"
+ ],
+ "outputs": [
+  "Still to set aside",
+  "Monthly amount needed",
+  "Projected at deadline (current pace)",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M30 10 #c4b5fd58 34 24 52 52 74 #c4b5fd74 91 66 102 88 110\" fill=\"none\" stroke=\"#c4b5fd\" stroke-width=\"11\" stroke-linecap=\"round\"/><path d=\"M84 22 #c4b5fd70 40 62 48 52 56\" fill=\"none\" stroke=\"#c4b5fd\" stroke-width=\"6\" opacity=\".65\"/></svg>"
+}

@@ -1,0 +1,10 @@
+name: ara3970
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Cash Flow Planner — financial planner for freelance cash flow with adjustable goals, deadlines and priorities (ARA 3970, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3970:
+    main: src/main.cr
